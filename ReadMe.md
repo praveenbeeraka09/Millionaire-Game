@@ -1,1 +1,1 @@
-A simple Python calculator that performs basic arithmetic operations, including addition, subtraction, multiplication, and division. It takes user input, processes the selected operation, and displays the result in a clean and easy-to-use interface.
+A Python-based "Who Wants to Be a Millionaire" quiz game where players answer multiple-choice questions, earn points for correct answers, and test their general knowledge through an interactive command-line experience.
