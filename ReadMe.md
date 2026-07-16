@@ -1,0 +1,1 @@
+A simple Python calculator that performs basic arithmetic operations, including addition, subtraction, multiplication, and division. It takes user input, processes the selected operation, and displays the result in a clean and easy-to-use interface.
